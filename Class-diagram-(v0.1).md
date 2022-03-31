@@ -1,3 +1,5 @@
-Welcome to the TeamPJT wiki!
+![Diagram_v01](https://user-images.githubusercontent.com/102651466/161000088-4d14b93c-9c60-459e-801d-8ceaac1d49f2.png)
 
-![image](https://user-images.githubusercontent.com/102651466/160992499-1f14af71-e3e6-4ac0-93c2-a86c69825304.png)
+DataBase - 이상갑 님
+Employee Manager - 박상우, 황기덕 님
+Command Processor - 김동환, 장동원 님
