@@ -14,5 +14,5 @@
   - [x] CommandDEL
 - [ ] EmployManager
   - [ ] runCommand
-  - [ ] cmdResultTostrList
+  - [x] cmdResultTostrList
 # 세부 클래스 구현 상황
