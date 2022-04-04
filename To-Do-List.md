@@ -12,5 +12,7 @@
   - [x] CommandSCH
   - [x] CommandMOD
   - [x] CommandDEL
-
+- [ ] EmployManager
+  - [ ] runCommand
+  - [ ] cmdResultTostrList
 # 세부 클래스 구현 상황
